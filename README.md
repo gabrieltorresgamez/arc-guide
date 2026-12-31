@@ -43,3 +43,7 @@ The rules for writing and fixing content (sources, own words, all or none, title
 
 Self-hosting: set `SITE_URL` in `compose.yml`, then `docker compose --profile site up -d --build`; nginx serves the
 site on port 8080. Re-run after changing `content/`.
+
+## Design
+
+The look is the Mediterranean Monograph system of [TORRES.](https://github.com/gabrieltorresgamez/TORRES.), vendored in `site/src/styles/torres/`. Its Source Serif 4, Source Sans 3 and Source Code Pro fonts are not CC0: they are under the SIL Open Font License 1.1 (`site/public/licenses/`).

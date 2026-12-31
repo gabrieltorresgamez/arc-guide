@@ -121,16 +121,16 @@ def load_articles():
     return arts
 
 
-# Torres colours for diagrams (they sit on a white plate in every theme): one accent at most, everything else coffee,
-# cream or grey, never the tool's default palette. Mermaid gets its "base" theme in the light Torres neutrals (mindmap
+# Torres colours for diagrams (they sit on a white plate in every theme): one accent at most, everything else ink,
+# linen or grey, never the tool's default palette. Mermaid gets its "base" theme in the light Torres neutrals (mindmap
 # branches in hairline grey); PlantUML and C4 render in monochrome. Only the rendering changes; the source shown under
 # "Diagram source" stays as written.
-_SCALE = {f"cScale{i}": "#c5c0b1" for i in range(12)} | {f"cScaleLabel{i}": "#201515" for i in range(12)}
+_SCALE = {f"cScale{i}": "#cbc3b6" for i in range(12)} | {f"cScaleLabel{i}": "#141d2b" for i in range(12)}
 MERMAID_INIT = "%%{init: " + json.dumps({"theme": "base", "themeVariables": {
-    "primaryColor": "#f8f4f0", "primaryBorderColor": "#8a877b", "primaryTextColor": "#201515", "lineColor": "#201515",
-    "secondaryColor": "#fffefb", "tertiaryColor": "#fffefb", "clusterBkg": "#fffefb", "clusterBorder": "#8a877b",
-    "noteBkgColor": "#f8f4f0", "noteBorderColor": "#8a877b", "actorBkg": "#f8f4f0", "actorBorder": "#8a877b",
-    "signalColor": "#201515", **_SCALE}, "themeCSS": "g.node * { filter: none !important; }"}) + "}%%\n"  # flat, no shadows
+    "primaryColor": "#f4f1eb", "primaryBorderColor": "#7d786f", "primaryTextColor": "#141d2b", "lineColor": "#141d2b",
+    "secondaryColor": "#ffffff", "tertiaryColor": "#ffffff", "clusterBkg": "#ffffff", "clusterBorder": "#7d786f",
+    "noteBkgColor": "#f4f1eb", "noteBorderColor": "#7d786f", "actorBkg": "#f4f1eb", "actorBorder": "#7d786f",
+    "signalColor": "#141d2b", **_SCALE}, "themeCSS": "g.node * { filter: none !important; }"}) + "}%%\n"  # flat, no shadows
 
 
 def torres_source(lang, src):
