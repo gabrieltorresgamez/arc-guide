@@ -13,10 +13,10 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Software Architecture Guide',
-			customCss: ['@fontsource-variable/bricolage-grotesque', './src/styles/custom.css'],
+			customCss: ['./src/styles/custom.css'],
 			expressiveCode: {
 				styleOverrides: {
-					borderRadius: '12px',
+					borderRadius: '0px',
 					borderWidth: '0px',
 					// The copy button is a Torres control: its hover is the edge turning ink (custom.css), not a background.
 					frames: { inlineButtonBackgroundIdleOpacity: '0', inlineButtonBackgroundHoverOrFocusOpacity: '0', inlineButtonBackgroundActiveOpacity: '0' },
